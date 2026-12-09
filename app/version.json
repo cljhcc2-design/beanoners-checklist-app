@@ -1,1 +1,1 @@
-{"versionCode": 14, "versionName": "0.14", "notes": "· 비품 여러 개 한 번에 추가\n  - 기본 비품에서 고르기: 분류를 누르면 그 분류 비품만 보이고, 분류별 모두 선택 가능\n  - 직접 입력: 한 줄에 하나씩 적으면 한꺼번에 추가 (예: 드리퍼 2개)\n· 비품 추가 창의 분류 버튼을 모두 보여주고 선택한 분류를 표시", "apk": "BeanownersChecklist.apk"}
+{"versionCode": 17, "versionName": "0.17", "notes": "· 비품을 2열·3열로 볼 수 있어요 (검색창 아래 '한줄 / 2열 / 3열')\n· 비품 칸을 얇게 줄여서 한 화면에 더 많이 보여요\n· 2·3열에서는 비품을 길게 누르면 수정", "apk": "BeanownersChecklist.apk"}
