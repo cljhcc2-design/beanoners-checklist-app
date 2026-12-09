@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "0.10", "notes": "· 기본 비품 53가지 등록 (커피·시음·포장·매대·필기구·기타)\n· 이미 있는 비품은 그대로 두고 빠진 것만 추가", "apk": "BeanownersChecklist.apk"}
+{"versionCode": 14, "versionName": "0.14", "notes": "· 비품 여러 개 한 번에 추가\n  - 기본 비품에서 고르기: 분류를 누르면 그 분류 비품만 보이고, 분류별 모두 선택 가능\n  - 직접 입력: 한 줄에 하나씩 적으면 한꺼번에 추가 (예: 드리퍼 2개)\n· 비품 추가 창의 분류 버튼을 모두 보여주고 선택한 분류를 표시", "apk": "BeanownersChecklist.apk"}
